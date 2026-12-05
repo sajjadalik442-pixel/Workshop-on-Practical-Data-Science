@@ -1,0 +1,495 @@
+patient_id,smoking_status,oily_food,processed_food,walking_pace,sleep_quality,outdoor_smoking_exposure_hrs_wk,pesticide_exposure
+PT865558,Never,Rarely,Daily,Brisk,Fair,1.0,No
+PT387987,Never,Weekly,Every day,Slow,Poor,0.0,No
+PT567767,Never,Weekly,Never,Average,Good,0.0,N
+PT262573,Former,Weekly,rarely,Average,Fair,0.0,N
+PT850307,Never,Rarely,,Slow,Poor,0.0,No
+PT539331,Never,Weekly,Rarely,Average,Fair,0.0,No
+PT864249,Former,Rarely,Daily,Slow,Fair,14.3,No
+PT191038,Former,rarely,Rarely,Brisk,Poor,0.0,No
+PT645618,Former,Weekly,Weekly,Slow,Poor,0.0,No
+PT356905,Never,weekly,Weekly,Average,Good,0.0,No
+PT762184,Former,Weekly,Weekly,Brisk,POOR,3.6,No
+PT724440,Current,Rarely,Rarely,Slow,,0.0,No
+PT290736,Never,Daily,Rarely,Average,poor,0.0,Yes
+PT907994,NEVER,weekly,Never,Slow,OK,18.2,No
+PT150021,Never,Weekly,Never,Brisk,Good,2.3,No
+PT501612,Never,Rarely,Rarely,slow pace,Fair,0.0,No
+PT235509,Never,Rarely,Never,Brisk,Fair,0.0,No
+PT927018,NEVER,weekly,Weekly,Average,Fair,0.9,No
+PT773120,Never,Rarely,Never,Average,good,10.0,No
+PT790930,current,Rarely,Daily,Slow,Good,0.0,No
+PT882029,Current,Never,Daily,Average,,0.0,No
+PT876055,Never,Weekly,Never,Average,good,0.0,No
+PT847428,Former,Rarely,Weekly,Slow,fair,0.0,No
+PT811170,current,Weekly,Rarely,Steady average pace,Poor,2.4,No
+PT613503,Never,Daily,Weekly,Brisk,Fair,0.0,No
+PT478325,NEVER,Weekly,Weekly,Steady average pace,Poor,0.0,No
+PT336923,Never,Weekly,Rarely,Slow,Fair,1.8,No
+PT104369,Never,Weekly,Rarely,Slow,Fair,5.9,N
+PT195422,Never,Weekly,Rarely,Brisk,Fair,1.1,No
+PT638141,Former,Rarely,Daily,brisk,POOR,0.0,N
+PT235079,Never,Weekly,Once a week,Slow,Fair,0.0,No
+PT370664,Never,Daily,Daily,Average,Good,0.0,No
+PT545144,Never,Daily,Once a week,Brisk,Good,0.0,No
+PT436041,Former,Weekly,Rarely,Slow,Poor,0.0,No
+PT188444,Ex-smoker,Daily,Weekly,Slow,Fair,0.0,N
+PT614804,current smoker,Never,rarely,Slow,Poor,0.0,No
+PT432955,Non-smoker,daily,Rarely,Average,Poor,0.0,No
+PT908800,Never,Weekly,Weekly,brisk,Good,0.0,Yes
+PT115140,Never,Daily,weekly,slow,Poor,0.0,No
+PT926880,,Weekly,Weekly,Slow,Fair,0.0,N
+PT546495,Never,Weekly,Weekly,Slow,Poor,0.0,No
+PT771027,,Weekly,Weekly,Brisk,Fair,0.0,No
+PT748147,Never,,rarely,slow,Poor,0.0,No
+PT278243,Former,Daily,Once a week,Slow,Fair,0.0,No
+PT616790,Never,Daily,rarely,Slow,Fair,3.3,no
+PT580684,Never,Rarely,Rarely,Slow,Poor,3.7,Yes
+PT687894,Never,Daily,Weekly,,fair,1.6,No
+PT820067,Never,Never,Rarely,Slow,Good,5.7,No
+PT665784,Ex-smoker,Weekly,Rarely,Average,Fair,0.0,No
+PT381226,NEVER,Seldom,Rarely,Average,Fair,0.0,No
+PT548044,Current,Rarely,Rarely,Average,Fair,0.0,No
+PT683292,Former,Weekly,Weekly,average,Poor,25.7,No
+PT677352,Never,Rarely,Weekly,Brisk,Poor,0.0,No
+PT737093,Never,never,Weekly,Average,Poor,0.8,No
+PT754886,Former,Rarely,Never,Average,Poor,2.7,No
+PT884793,Current,Rarely,Weekly,Steady average pace,Poor,0.0,No
+PT631505,Never,rarely,Never,average,Good,0.0,No
+PT360731,Current,Weekly,Never,Average,Good,13.1,No
+PT585450,NEVER,Weekly,Weekly,Average,Poor,0.9,no
+PT277209,Quit,never,never,brisk,Poor,1.3,Yes
+PT807590,Never,Weekly,Never,slow pace,Poor,,No
+PT358628,Former,,Daily,Slow,Good,0.0,No
+PT841796,Former,Never,Once a week,Brisk,Poor,6.9,No
+PT953272,Current,Never,Weekly,average,Fair,0.0,No
+PT438946,Current,Weekly,Weekly,slow,,13.6,No
+PT155174,never,Weekly,Rarely,Average,OK,1.2,No
+PT279737,Former,Never,Rarely,Brisk,Fair,0.0,N
+PT804481,Former,Daily,Weekly,Average,Poor,8.6,Yes
+PT376748,current smoker,Weekly,Weekly,Slow,Poor,,No
+PT583618,Quit,Weekly,Weekly,slow pace,good,0.0,No
+PT136618,current,,Never,Slow,Fair,0.0,No
+PT645543,Never,Rarely,Daily,Slow,Fair,,No
+PT452819,Former,Weekly,Weekly,Average,poor,0.0,no
+PT299555,Never,weekly,Never,Brisk,GOOD,200.0,No
+PT239605,Former,,rarely,Brisk,Poor,3.8,No
+PT240108,Never,Rarely,Rarely,Average,Poor,2.2,No
+PT933537,Former,Never,Daily,Slow,Good,1.9,No
+PT746440,Former,Rarely,Rarely,Slow,Fair,0.0,Yes
+PT311354,Former,,Weekly,Slow,Poor,3.3,N
+PT953638,Current,Weekly,Weekly,Average,Poor,0.0,Yes
+PT369099,Never,Seldom,Weekly,Slow,Fair,0.0,No
+PT903143,Current,Weekly,Weekly,Average,Poor,0.0,No
+PT569357,Current,Rarely,Never,Steady average pace,Good,0.0,N
+PT970212,Former,Weekly,Weekly,Brisk,Fair,1.5,N
+PT760587,Never,Weekly,rarely,Average,Poor,0.0,No
+PT588790,Former,Weekly,Weekly,Average,GOOD,1.5,No
+PT775929,Never,Weekly,Daily,Slow,poor,4.8,No
+PT446083,Former,Never,Weekly,Brisk,Fair,3.8,no
+PT787488,Current,,Weekly,slow pace,GOOD,8.8,N
+PT202147,Current,Seldom,Rarely,Slow,Poor,6.2,No
+PT431328,Former,Weekly,Weekly,Slow,Poor,25.3,Yes
+PT589491,Never,,Weekly,Brisk,good,0.0,No
+PT624639,Former,Rarely,Never,Average,poor,0.0,Yes
+PT777643,Never,Weekly,,Slow,OK,0.0,No
+PT553468,Never,Rarely,daily,Slow,Poor,0.0,No
+PT485075,Quit,Rarely,Rarely,Average,Poor,0.0,No
+PT336372,Former,Rarely,rarely,Average,Fair,0.0,No
+PT107753,NEVER,Rarely,Weekly,Brisk,Poor,0.0,No
+PT599873,Current,Seldom,rarely,Average,POOR,0.0,Yes
+PT471349,Current,Weekly,Daily,Steady average pace,Fair,0.0,No
+PT463819,NEVER,Weekly,Weekly,brisk,Poor,0.0,No
+PT949720,Current,Weekly,Rarely,Average,Poor,0.0,Yes
+PT978748,Current,,Weekly,Average,poor,,No
+PT603969,Never,,rarely,Slow,Fair,0.0,No
+PT635563,Former,Weekly,Weekly,Brisk,Fair,0.3,No
+PT172223,Former,Weekly,Rarely,Slow,GOOD,0.0,No
+PT599324,former,Rarely,rarely,Slow,OK,10.2,No
+PT786706,Former,Never,Weekly,Brisk,good,0.0,No
+PT282147,Former,Rarely,Rarely,Average,Poor,8.6,no
+PT580265,NEVER,Rarely,Rarely,Average,Poor,0.0,N
+PT533199,Never,weekly,Daily,Slow,Poor,0.0,No
+PT938195,current,Weekly,Weekly,Average,poor,29.1,No
+PT122622,current smoker,Never,rarely,Average,Fair,0.0,No
+PT160628,Never,rarely,Rarely,Average,OK,,Yes
+PT583192,Never,rarely,Every day,Average,Poor,0.0,No
+PT520992,Current,Never,,Average,Poor,6.2,Y
+PT573988,Never,Never,weekly,average,Poor,1.0,No
+PT859737,Current,Weekly,Rarely,Brisk,Poor,0.0,No
+PT733805,Never,rarely,Rarely,,Poor,0.0,No
+PT431402,Former,Rarely,weekly,Average,Fair,0.0,N
+PT989934,Never,Weekly,daily,Average,Good,1.4,No
+PT853960,Current,daily,Weekly,Slow,Good,6.1,No
+PT512335,never,Rarely,Never,Average,Fair,0.0,no
+PT662247,Never,Rarely,Weekly,Average,,0.0,No
+PT853553,Non-smoker,,weekly,Brisk,Good,1.1,No
+PT413582,Former,Daily,Weekly,Fast,Poor,0.0,Yes
+PT959643,Never,Weekly,rarely,Average,Poor,,No
+PT756276,Current,rarely,Weekly,Slow,Fair,0.0,No
+PT438213,NEVER,Rarely,never,Brisk,Good,0.0,No
+PT881156,Never,Weekly,Daily,Slow,Fair,0.0,Yes
+PT727547,Never,Weekly,Weekly,Average,Fair,2.6,No
+PT367037,Never,never,Never,Brisk,Good,4.9,No
+PT150644,Current,Rarely,rarely,Slow,Poor,0.0,No
+PT785710,Never,Rarely,Weekly,Average,Poor,0.0,No
+PT390184,Never,Rarely,Never,Slow,Good,2.0,Yes
+PT367625,Never,Daily,Rarely,Average,,0.0,No
+PT897487,Never,Weekly,Weekly,Fast,Poor,1.2,No
+PT813945,Never,Never,Weekly,Average,Poor,0.0,No
+PT574802,Never,weekly,Rarely,Slow,Poor,0.0,No
+PT392063,Never,Weekly,rarely,Brisk,Poor,0.0,Yes
+PT771479,Former,Never,Rarely,Average,Poor,0.0,No
+PT144162,Former,Weekly,Weekly,Fast,Poor,0.0,Yes
+PT338309,Current,Weekly,Weekly,Average,Poor,,No
+PT878197,Never,Daily,Rarely,Average,poor,3.1,No
+PT270304,Never,rarely,Rarely,Slow,Fair,0.0,No
+PT638101,Never,Weekly,Rarely,brisk,Poor,0.0,No
+PT410683,,Seldom,Rarely,Average,Fair,0.0,No
+PT458847,Never,rarely,Rarely,Average,Poor,0.0,No
+PT404020,,never,Rarely,Average,Good,3.2,No
+PT146562,Never,Never,Rarely,slow,Fair,4.0,No
+PT397336,Never,Weekly,Daily,Slow,Good,0.3,Yes
+PT851726,Never,Rarely,Weekly,Slow,Fair,0.0,no
+PT475161,Quit,Never,Weekly,Average,Fair,0.0,N
+PT492951,Never,Weekly,Weekly,Average,Fair,0.0,No
+PT554634,Current,rarely,Rarely,Brisk,Good,0.0,No
+PT342535,Former,Never,Rarely,,poor,0.0,No
+PT669558,Ex-smoker,Rarely,rarely,average,Good,0.0,No
+PT181363,Former,Rarely,weekly,Average,Poor,0.0,No
+PT277355,Never,weekly,Rarely,Average,Fair,0.4,N
+PT865072,Non-smoker,Weekly,,,Poor,2.7,No
+PT287997,Ex-smoker,Never,Weekly,Brisk,Fair,1.5,No
+PT720580,Never,rarely,Weekly,,Fair,3.3,No
+PT234914,Non-smoker,rarely,Never,Brisk,Good,0.0,N
+PT172842,Former,Weekly,Daily,average,,0.1,No
+PT274598,Never,Rarely,Weekly,Average,Poor,15.6,Yes
+PT441984,Former,weekly,Daily,Brisk,Poor,0.0,No
+PT739916,Former,Never,Rarely,Brisk,Fair,6.7,no
+PT632808,Current,Rarely,Rarely,Slow,Fair,0.0,No
+PT363596,Never,Weekly,Never,Slow,Fair,0.0,N
+PT964693,Never,Rarely,Rarely,Slow,Poor,,No
+PT153278,Former,Daily,Never,Brisk,Fair,8.0,Yes
+PT269227,Current,Rarely,Rarely,Average,Fair,0.0,No
+PT584530,Never,Rarely,,Average,,0.0,No
+PT126817,Non-smoker,WEEKLY,Weekly,Slow,Poor,3.0,No
+PT882052,Never,Daily,Weekly,Average,,0.0,Yes
+PT750971,Never,Weekly,Weekly,Average,Poor,0.0,No
+PT450809,Never,Weekly,Weekly,brisk,Poor,3.3,No
+PT877675,Never,Never,rarely,Average,Fair,0.7,No
+PT347481,NEVER,Every day,Weekly,slow pace,Poor,0.0,No
+PT273720,Never,Rarely,Daily,slow pace,Poor,,No
+PT794315,Former,Daily,Daily,Average,Good,0.0,No
+PT174908,Former,Weekly,never,Average,Poor,9.6,No
+PT369301,Never,Rarely,Rarely,Average,Poor,0.0,No
+PT785876,Non-smoker,Weekly,,Average,Poor,0.0,No
+PT410727,Non-smoker,Rarely,Never,,Poor,0.0,N
+PT885252,never,Seldom,Weekly,Average,Poor,5.2,No
+PT733117,Current,WEEKLY,Rarely,Steady average pace,Fair,4.3,No
+PT781122,former,Seldom,Rarely,slow pace,Poor,0.0,No
+PT520427,Former,Weekly,Rarely,,Good,3.5,no
+PT278157,NEVER,Never,Rarely,Average,Poor,0.0,Yes
+PT228704,never,,Never,,poor,3.2,No
+PT160258,Current,weekly,Daily,Slow,Poor,0.0,No
+PT447144,Former,Rarely,Daily,Average,good,,No
+PT799884,Never,weekly,Once a week,slow,Fair,9.3,No
+PT223270,Former,,Weekly,Average,fair,0.0,no
+PT987601,Never,Weekly,Never,slow,Fair,3.8,no
+PT123906,Former,Weekly,,Average,Poor,12.1,No
+PT636700,Non-smoker,Daily,Never,Brisk,Fair,0.0,No
+PT723177,Never,weekly,Rarely,Slow,Good,0.0,No
+PT404722,Never,Daily,Daily,Average,Poor,0.1,Yes
+PT188030,Quit,Weekly,Weekly,Slow,Fair,1.0,No
+PT312999,Never,Rarely,Daily,Average,poor,0.0,No
+PT331810,Non-smoker,Daily,Weekly,Brisk,Fair,0.0,Yes
+PT105758,Never,Daily,Once a week,Slow,Fair,0.0,N
+PT716530,Former,Daily,Daily,Slow,OK,2.4,No
+PT950232,Former,Weekly,rarely,Brisk,Good,14.0,No
+PT626631,Never,weekly,Rarely,Slow,POOR,0.0,No
+PT951973,Never,Never,Rarely,Average,Poor,0.5,No
+PT187229,Never,Never,Rarely,Average,Poor,2.6,No
+PT378356,NEVER,Daily,Weekly,Fast,Fair,0.0,No
+PT995163,Former,Weekly,,Slow,Fair,0.2,No
+PT787414,Never,Weekly,Weekly,Brisk,Poor,,No
+PT891246,Never,WEEKLY,weekly,slow pace,poor,3.6,Yes
+PT854246,Never,rarely,Rarely,Brisk,Good,0.0,No
+PT270509,never,Rarely,Rarely,Average,fair,0.4,No
+PT857854,current smoker,,Daily,Average,Fair,0.0,No
+PT109839,NEVER,Daily,Rarely,Slow,Fair,,Yes
+PT362966,,Rarely,Rarely,Slow,Good,0.0,No
+PT521480,Former,Rarely,weekly,Average,Poor,2.2,No
+PT724328,Never,Weekly,Rarely,Average,Poor,0.0,No
+PT442004,Never,Rarely,Weekly,Average,Good,0.0,No
+PT691556,Current,rarely,Weekly,Average,Fair,0.0,No
+PT404984,Current,Seldom,Weekly,Average,Good,0.3,No
+PT233040,Never,Rarely,Rarely,Average,Poor,1.2,No
+PT414775,Former,Rarely,Rarely,Steady average pace,Fair,0.0,No
+PT569179,NEVER,Weekly,Daily,Average,Poor,0.0,No
+PT957349,Never,Every day,Weekly,Steady average pace,Fair,0.0,No
+PT775177,Current,rarely,Weekly,Brisk,Poor,0.0,No
+PT125211,current,Never,Weekly,Average,Poor,0.0,No
+PT910143,Never,Rarely,,Slow,Poor,1.5,No
+PT457516,,Weekly,Weekly,Average,Fair,2.5,No
+PT107173,never,Rarely,Weekly,slow pace,Fair,4.1,Yes
+PT897604,,Rarely,Rarely,Average,good,0.0,No
+PT776040,Never,Weekly,Rarely,Steady average pace,Poor,0.0,No
+PT210044,former,Weekly,Weekly,Average,Fair,0.0,No
+PT170841,Current,Weekly,Rarely,Brisk,Good,0.0,No
+PT257024,Never,Weekly,daily,average,Fair,0.0,Yes
+PT487883,Former,Seldom,daily,Slow,Fair,9.3,No
+PT844529,Current,never,Rarely,Average,OK,0.0,No
+PT885647,Former,Never,Rarely,Steady average pace,POOR,0.0,No
+PT978911,Former,Weekly,Weekly,Slow,,1.0,No
+PT338969,Never,Daily,Rarely,Slow,OK,0.0,No
+PT616098,Former,Rarely,Weekly,Average,Poor,0.0,No
+PT492366,Former,Weekly,Weekly,Steady average pace,Poor,5.8,N
+PT294553,Current,Weekly,Rarely,,Fair,0.0,No
+PT121374,Never,Rarely,Rarely,slow,Good,0.0,No
+PT211443,Never,Weekly,Once a week,Average,Poor,0.0,No
+PT780327,Never,Weekly,Rarely,Slow,,0.5,N
+PT628496,Former,Rarely,Rarely,Slow,Poor,0.0,No
+PT727477,Former,Weekly,Daily,Average,Good,0.0,No
+PT604961,Current,weekly,Rarely,Slow,Good,0.0,No
+PT271426,Former,Rarely,Rarely,Average,Fair,2.4,No
+PT987114,Never,Never,Weekly,Steady average pace,Fair,0.0,No
+PT162204,Current,Weekly,Rarely,Average,Poor,4.2,No
+PT726523,never,Rarely,Daily,Average,Poor,1.5,No
+PT929446,Former,Weekly,Weekly,Fast,Poor,0.0,No
+PT440805,Never,Rarely,Rarely,Brisk,Fair,,No
+PT499150,Former,Rarely,Weekly,Slow,Fair,0.0,No
+PT460831,former,Daily,Rarely,Slow,Poor,0.0,No
+PT483509,NEVER,Rarely,weekly,,Good,0.0,No
+PT397887,Never,Daily,Weekly,Slow,Fair,11.9,No
+PT599636,Never,Rarely,Rarely,Average,Poor,0.0,No
+PT359173,NEVER,weekly,Weekly,Slow,Fair,0.0,No
+PT641779,Never,WEEKLY,Rarely,Slow,Fair,0.0,No
+PT565117,Never,Rarely,Rarely,Average,Good,0.0,No
+PT401879,Never,Weekly,Daily,Steady average pace,Good,0.0,No
+PT186247,former,Rarely,Weekly,Average,Poor,13.1,No
+PT600203,Former,Never,Weekly,Slow,Poor,5.6,No
+PT374864,Current,Weekly,Rarely,Slow,Poor,0.0,No
+PT451786,Never,Rarely,Weekly,Average,Fair,0.0,No
+PT381698,Never,Rarely,Never,Average,poor,9.6,No
+PT843633,Current,Rarely,Once a week,Slow,Poor,66.9,No
+PT293105,Quit,Daily,Rarely,Slow,Poor,0.0,No
+PT289744,Never,WEEKLY,Never,Brisk,Poor,0.9,No
+PT861275,Never,Weekly,Rarely,Average,Good,0.0,No
+PT973857,Ex-smoker,Rarely,Never,Average,Good,0.0,No
+PT865389,former,Weekly,Weekly,Brisk,poor,0.0,No
+PT569543,Never,Daily,Weekly,Average,Poor,0.0,Yes
+PT132771,current,Weekly,Weekly,Brisk,Poor,0.0,Yes
+PT711115,Non-smoker,Rarely,Weekly,Average,,2.9,No
+PT961181,Never,Weekly,Rarely,average,Poor,0.0,No
+PT338284,current,Rarely,Rarely,brisk,Poor,0.0,No
+PT938611,Never,Daily,Weekly,Slow,Poor,3.7,no
+PT220379,Never,Weekly,Rarely,Brisk,fair,0.0,Yes
+PT313733,NEVER,Weekly,Rarely,Average,Fair,2.6,No
+PT289398,Never,Weekly,Rarely,brisk,Poor,0.0,N
+PT132249,Current,Weekly,Rarely,Brisk,Poor,6.7,No
+PT248395,Never,Weekly,Never,Slow,Good,8.3,No
+PT153210,Never,,Rarely,,POOR,0.0,No
+PT969138,Current,Weekly,Rarely,Brisk,Good,0.0,No
+PT319915,Non-smoker,Every day,Weekly,average,Good,12.2,No
+PT549394,Never,Rarely,never,Average,Fair,0.0,No
+PT862724,Never,Rarely,Weekly,,,0.0,No
+PT722224,Never,Daily,Weekly,,Poor,0.0,No
+PT506700,Never,Rarely,Never,Average,poor,0.0,no
+PT935760,NEVER,Daily,Weekly,Average,Fair,0.0,No
+PT462815,Never,Weekly,Weekly,Slow,Fair,0.0,No
+PT253238,current smoker,Rarely,never,average,Poor,12.2,No
+PT812913,Never,Daily,Once a week,Fast,Poor,,No
+PT539883,Current,Rarely,Rarely,Average,Poor,3.9,No
+PT753045,Never,,Never,,Poor,0.0,No
+PT363397,NEVER,Weekly,Weekly,Slow,Poor,0.0,No
+PT728174,Current,Daily,Weekly,Average,Poor,6.8,No
+PT920251,never,Weekly,never,,Good,,No
+PT736591,Former,Rarely,Rarely,Slow,Poor,0.0,No
+PT138841,Former,Never,Weekly,,Fair,0.0,No
+PT991944,Never,Never,Rarely,Average,,0.0,No
+PT311171,NEVER,Weekly,never,Average,Poor,7.4,No
+PT213852,Never,Weekly,Daily,Slow,Poor,1.9,No
+PT196543,Never,Daily,rarely,Average,Good,0.0,No
+PT269217,Former,Seldom,Weekly,Average,Fair,0.5,No
+PT356459,Former,weekly,Rarely,Brisk,Good,21.4,No
+PT737784,Never,Rarely,Rarely,Slow,Good,3.2,No
+PT398168,Ex-smoker,Never,,Slow,Poor,7.3,No
+PT392269,Former,Weekly,Never,Slow,Fair,0.8,No
+PT325712,,rarely,Never,Average,Good,0.0,No
+PT162205,Never,Never,Daily,Average,Good,2.5,No
+PT533809,Never,WEEKLY,Rarely,Average,Good,0.0,No
+PT416306,Never,Weekly,Never,Average,Fair,0.0,N
+PT976990,Never,Rarely,,average,Fair,0.0,No
+PT396649,former,Never,Rarely,Average,Good,0.0,N
+PT140359,Former,Weekly,Weekly,Slow,Fair,2.3,N
+PT478029,Never,Daily,weekly,Brisk,Poor,0.0,No
+PT335582,Former,WEEKLY,Never,Brisk,GOOD,5.1,No
+PT739549,Never,Weekly,Rarely,,Fair,0.0,No
+PT614368,former,Weekly,Daily,Average,Good,0.0,No
+PT523176,Former,Daily,Daily,Slow,Fair,8.0,No
+PT859780,Non-smoker,Weekly,Daily,Average,Fair,0.0,No
+PT605561,Current,never,Weekly,average,Fair,0.0,No
+PT789032,Former,Weekly,Weekly,Slow,Poor,0.0,No
+PT628713,Never,Seldom,Rarely,Slow,,0.0,No
+PT818624,former,Rarely,weekly,Slow,Poor,0.0,No
+PT211512,Never,Weekly,Weekly,Average,Poor,0.0,No
+PT726450,Former,Rarely,Never,Slow,Good,0.0,Yes
+PT751168,former,Never,never,Slow,Poor,9.6,No
+PT194135,Former,Never,Rarely,brisk,Fair,0.9,No
+PT485996,Former,Weekly,Weekly,Average,Fair,0.0,N
+PT900138,NEVER,Rarely,Never,Average,Fair,0.0,No
+PT650935,Former,Weekly,Rarely,Average,Fair,0.0,Yes
+PT583726,Former,Weekly,Rarely,slow pace,poor,4.1,No
+PT843835,Never,Weekly,,,Poor,0.0,Yes
+PT754398,,Never,Weekly,Average,Fair,6.6,No
+PT634091,Former,Rarely,Rarely,Slow,Poor,0.0,No
+PT997813,Current,Daily,Never,Brisk,Good,13.7,Yes
+PT159740,Never,Rarely,never,Slow,Good,0.0,No
+PT786605,Ex-smoker,Never,Weekly,slow,Fair,0.0,No
+PT237873,Never,Daily,Weekly,Average,Poor,0.0,No
+PT524304,Never,Rarely,Weekly,Slow,Poor,0.0,No
+PT259510,never,Never,Rarely,Slow,Poor,0.0,No
+PT572010,Never,Weekly,Rarely,Average,Fair,1.2,No
+PT191068,Former,Rarely,Weekly,Brisk,Poor,0.0,Yes
+PT244336,Former,Weekly,Rarely,Average,Fair,0.0,No
+PT456657,Ex-smoker,Weekly,Weekly,Average,OK,1.6,No
+PT428462,Never,,Weekly,Brisk,Fair,1.6,No
+PT408856,Never,,Once a week,Slow,Poor,,No
+PT183465,Never,Weekly,Daily,Slow,Good,0.0,No
+PT167795,Former,WEEKLY,Weekly,Brisk,,0.0,No
+PT521758,Never,Weekly,Weekly,Average,Fair,7.9,No
+PT649235,Never,Never,Daily,Brisk,Poor,0.0,N
+PT244546,NEVER,never,Rarely,slow pace,Fair,2.0,No
+PT283144,Current,Rarely,Rarely,Average,Fair,4.1,No
+PT778794,Former,,Weekly,Slow,poor,0.0,N
+PT633023,NEVER,Rarely,Weekly,Average,Good,7.6,N
+PT485425,never,Rarely,Rarely,Slow,Fair,3.4,No
+PT909453,current,Rarely,Every day,Slow,,0.0,Yes
+PT845289,Never,Weekly,Never,Slow,Fair,1.2,No
+PT991170,Former,Rarely,Never,Average,Fair,,No
+PT129322,Never,Never,Daily,Average,Fair,0.0,No
+PT303268,never,Weekly,Daily,Brisk,Poor,2.4,No
+PT987122,Former,Never,rarely,brisk,,0.0,No
+PT761293,Former,Daily,Every day,Slow,Good,4.7,No
+PT632208,current,Rarely,Rarely,brisk,Poor,0.0,No
+PT851749,Never,Daily,Daily,Average,Fair,,No
+PT345826,Former,Rarely,Weekly,Average,POOR,,No
+PT650557,Never,Weekly,rarely,Average,Fair,0.0,No
+PT476619,Current,Weekly,Weekly,Brisk,Good,0.0,No
+PT142515,Former,daily,Never,Slow,POOR,4.0,N
+PT404474,Current,Rarely,Daily,,Poor,0.0,No
+PT898875,never,Weekly,Rarely,Slow,Fair,0.0,No
+PT788694,Never,Seldom,Never,Average,Good,0.0,N
+PT902600,Never,Weekly,Rarely,Slow,Poor,1.8,No
+PT906931,current smoker,Rarely,Rarely,Slow,Fair,0.0,No
+PT918403,Smoker,Rarely,Weekly,Slow,,0.0,No
+PT429838,Never,Daily,Weekly,Average,Good,0.0,No
+PT881784,Current,Weekly,Never,Slow,Poor,0.6,No
+PT548582,Current,rarely,Rarely,Average,Fair,0.0,No
+PT376382,Former,Rarely,Weekly,Average,Poor,21.0,No
+PT116960,Current,Daily,Rarely,Average,Fair,19.1,No
+PT556689,Never,Rarely,Rarely,Slow,POOR,1.7,No
+PT622216,Never,Seldom,Weekly,Average,POOR,0.0,Yes
+PT750776,Current,Daily,Weekly,brisk,Poor,0.0,Yes
+PT574633,Current,Rarely,Once a week,Slow,Poor,0.0,No
+PT721927,NEVER,Weekly,Weekly,Brisk,,0.0,No
+PT653714,Non-smoker,Weekly,Daily,brisk,poor,0.0,No
+PT200926,Former,Never,Rarely,Brisk,Fair,1.2,No
+PT431812,Former,Daily,Weekly,Average,Poor,16.0,No
+PT195174,NEVER,Weekly,Daily,Average,Poor,0.0,No
+PT550468,Current,Weekly,Daily,Steady average pace,Fair,9.6,No
+PT697848,Never,Weekly,Weekly,Brisk,Fair,2.1,No
+PT365880,Former,Weekly,Weekly,brisk,poor,13.3,Yes
+PT997315,Ex-smoker,Every day,Rarely,Slow,Fair,12.6,No
+PT868040,Never,Rarely,,Average,Fair,-3.0,No
+PT328971,Non-smoker,Weekly,Weekly,average,Fair,0.0,Yes
+PT366289,Current,Every day,Weekly,Slow,Poor,1.9,No
+PT164662,Former,Rarely,Weekly,average,Fair,,No
+PT416789,Former,Weekly,Rarely,Brisk,Fair,1.8,No
+PT668395,Never,Daily,Never,average,Poor,4.8,No
+PT277169,Current,Weekly,,Slow,Poor,10.6,No
+PT322501,Never,,rarely,Average,OK,0.0,No
+PT610805,Current,Daily,Daily,Steady average pace,Fair,0.0,No
+PT698533,Never,Rarely,Never,Average,Fair,2.1,No
+PT140383,Smoker,Weekly,Weekly,Steady average pace,Fair,10.6,No
+PT189093,Non-smoker,Weekly,Daily,Brisk,POOR,3.3,No
+PT655788,Never,Daily,Once a week,Average,Fair,20.7,No
+PT127123,Former,Weekly,Rarely,Slow,Poor,6.8,No
+PT224680,Never,Weekly,Rarely,slow pace,Good,0.0,No
+PT663960,Never,Never,Weekly,Steady average pace,Good,4.3,No
+PT950271,Former,Rarely,,Average,Good,29.4,N
+PT825067,Former,WEEKLY,weekly,Slow,Good,20.6,Y
+PT271470,Former,Rarely,Rarely,Average,Good,0.3,No
+PT299240,Never,Rarely,rarely,Average,Good,0.0,N
+PT450706,Never,Rarely,Daily,Slow,Good,,No
+PT825457,Never,Weekly,Never,Slow,Good,0.1,No
+PT501457,never,Rarely,never,average,Poor,0.0,No
+PT102717,Never,Rarely,Rarely,Average,Poor,4.6,Yes
+PT165511,Never,Daily,Never,Average,Good,0.0,No
+PT449155,Current,Weekly,,Fast,Poor,16.0,No
+PT195966,Never,Daily,Never,Average,Fair,1.3,No
+PT988275,Current,never,Never,brisk,Fair,0.0,Yes
+PT361423,Never,Daily,Weekly,Slow,Fair,0.0,No
+PT529767,Never,Weekly,daily,Average,Fair,0.0,no
+PT210564,Never,Rarely,Rarely,Slow,good,0.0,Yes
+PT848969,Never,Daily,Weekly,brisk,Good,4.1,No
+PT593302,Quit,Weekly,Never,Brisk,Fair,0.0,No
+PT515900,Never,Daily,,average,Poor,7.3,Yes
+PT537265,Current,Weekly,Daily,Slow,Fair,7.2,no
+PT926547,Never,Never,Rarely,Slow,Poor,0.0,No
+PT135556,Former,Rarely,Daily,Slow,Good,,No
+PT493375,Former,Daily,Weekly,Average,OK,0.7,No
+PT113494,Former,Weekly,rarely,brisk,Fair,5.2,No
+PT722460,Current,Rarely,Never,Slow,Good,0.0,No
+PT219782,Never,Weekly,Never,Slow,Poor,0.0,No
+PT844667,Current,Weekly,,Average,OK,9.3,no
+PT396757,Never,Daily,Daily,Average,Poor,0.0,No
+PT974486,Never,Rarely,Rarely,Brisk,Poor,4.6,No
+PT184187,Former,Rarely,,Average,Poor,0.0,No
+PT180011,Never,Daily,Weekly,Brisk,Fair,1.2,No
+PT659244,Never,Weekly,Weekly,Average,Good,0.0,No
+PT627851,Never,Rarely,Weekly,Average,OK,0.0,N
+PT627498,Never,weekly,Weekly,Brisk,poor,0.0,No
+PT944369,Never,Rarely,Rarely,brisk,Fair,0.0,No
+PT697813,Current,Weekly,Weekly,Average,Good,0.2,Yes
+PT755360,Former,Daily,Weekly,Average,Fair,5.2,No
+PT432506,Never,Rarely,rarely,average,Poor,0.0,No
+PT443527,Current,Rarely,Rarely,Average,,5.6,No
+PT161750,Never,Rarely,Rarely,Brisk,GOOD,16.4,No
+PT316010,Current,Weekly,Daily,Slow,Good,0.0,No
+PT183121,Ex-smoker,Rarely,Weekly,Slow,POOR,1.2,No
+PT990893,Never,Never,Never,Brisk,Poor,,No
+PT781531,Never,Daily,Weekly,Slow,Fair,1.5,No
+PT988962,Never,Weekly,Weekly,Slow,Poor,0.2,Yes
+PT118466,Never,Rarely,never,Average,,0.0,No
+PT263966,Never,Never,Rarely,Average,Good,0.0,no
+PT815768,Former,Rarely,Once a week,Slow,Fair,0.0,No
+PT335863,Current,Daily,Rarely,Slow,Poor,0.0,Yes
+PT654852,Current,Weekly,Daily,Brisk,Poor,,No
+PT375464,Current,Weekly,Rarely,Slow,Poor,12.0,No
+PT101391,NEVER,Weekly,Rarely,Brisk,Fair,6.9,No
+PT347140,Never,Weekly,Rarely,Brisk,Good,0.3,No
+PT858120,Never,weekly,Weekly,Average,poor,1.2,No
+PT884706,Ex-smoker,Rarely,Daily,Brisk,Poor,0.0,Yes
+PT376228,current,Rarely,Never,Average,Fair,0.0,Yes
+PT917629,Never,Never,Rarely,Brisk,Poor,0.0,No
+PT848675,Former,Daily,rarely,Slow,Poor,1.8,No
+PT538336,Never,Rarely,Rarely,Average,,0.0,no
+PT585381,Current,Daily,Weekly,Average,Poor,0.0,No
+PT145340,Current,Rarely,Rarely,Average,Poor,18.6,No
+PT873957,never,Rarely,Daily,Average,Good,0.0,No
+PT154538,Never,Daily,Once a week,brisk,OK,0.0,No
+PT733558,Non-smoker,Weekly,Weekly,Slow,Poor,5.7,No
+PT423218,Never,Rarely,Daily,slow,Poor,6.4,no
+PT713606,Non-smoker,Rarely,Weekly,Average,Poor,5.1,no
+PT780576,Current,Weekly,Weekly,Average,Poor,0.0,Yes
+PT926376,Former,Rarely,Weekly,Slow,GOOD,0.0,No
+PT780441,Never,Weekly,Rarely,Average,Fair,1.4,Yes
+PT600340,Never,Weekly,never,Slow,Poor,0.0,N
+PT152820,Never,Daily,Weekly,Slow,Fair,4.0,No
+PT188405,Quit,Weekly,Weekly,Slow,,0.0,no
+PT152282,Never,Daily,Every day,average,Poor,2.6,No
+PT722584,Former,Rarely,Rarely,Slow,Poor,0.0,No
+PT394134,Never,rarely,Rarely,Slow,Poor,0.0,N
+PT899243,Current,Rarely,Weekly,Average,,0.0,No
+PT283842,Smoker,Weekly,Never,Average,Fair,0.0,No
+PT704328,never,Rarely,Rarely,Brisk,good,9.3,No
